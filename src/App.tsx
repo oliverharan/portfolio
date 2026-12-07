@@ -55,8 +55,8 @@ function App() {
   };
 
   // Resume download links.
-  const resumeDocx = `${import.meta.env.BASE_URL}docs/Oliver_Haran_Resume_2026.docx`;
-  const resumePdf = `${import.meta.env.BASE_URL}docs/Oliver_Haran_Resume_2026.pdf`;
+  const resumeDocx = `${import.meta.env.BASE_URL}docs/Oliver_Haran_Resume2026.docx`;
+  const resumePdf = `${import.meta.env.BASE_URL}docs/Oliver_Haran_Resume2026.pdf`;
 
   return (
     <>
@@ -99,7 +99,7 @@ function App() {
         <div className="d-flex gap-15">
           <a
             href={resumeDocx}
-            download="Oliver_Haran_Resume_2026.docx"
+            download="Oliver_Haran_Resume2026.docx"
             className="resume"
           >
             Download resume .docx
@@ -107,7 +107,7 @@ function App() {
 
           <a
             href={resumePdf}
-            download="Oliver_Haran_Resume_2026.pdf"
+            download="Oliver_Haran_Resume2026.pdf"
             className="resume"
           >
             Download resume .pdf
